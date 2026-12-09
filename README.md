@@ -7,10 +7,13 @@ A static web app that creates strong, random passwords in your browser. You choo
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)
+[![Live demo](https://img.shields.io/badge/demo-live-00C7B7?logo=netlify&logoColor=white)](https://password-generator-green.netlify.app/)
 
-[Features](#features) · [Getting started](#getting-started) · [How it works](#how-it-works) · [Security](#security) · [License](#license)
+[Live demo](https://password-generator-green.netlify.app/) · [Features](#features) · [Getting started](#getting-started) · [How it works](#how-it-works) · [Security](#security) · [License](#license)
 
-![The Password Generator with length and character-type options and a generated password](docs/screenshot.png)
+**▶ [Try it live at password-generator-green.netlify.app](https://password-generator-green.netlify.app/)**. There's nothing to install: open the link and generate a password. It's served over HTTPS, so copying to the clipboard works.
+
+[![The Password Generator with length and character-type options and a generated password](docs/screenshot.png)](https://password-generator-green.netlify.app/)
 
 ---
 
@@ -72,6 +75,8 @@ You can also open `index.html` directly in your browser.
 
 ## Usage
 
+Open the [live demo](https://password-generator-green.netlify.app/), or run it locally (see [Getting started](#getting-started)). Then:
+
 1. Set **Password Length** (4–128).
 2. Tick the character types you want.
 3. Click **Generate Password**. The new password appears selected in the box.
@@ -122,9 +127,11 @@ If you find a security problem, please [open an issue](https://github.com/vincen
 
 ## Deployment
 
+The app is deployed on **Netlify** at <https://password-generator-green.netlify.app/>.
+
 The app is fully static, so any static host works: GitHub Pages, Netlify, Vercel or Cloudflare Pages. Use HTTPS (all of these do by default) so the Clipboard API works.
 
-**GitHub Pages:**
+**To host your own copy on GitHub Pages:**
 
 1. Open the repository's **Settings → Pages**.
 2. Under **Build and deployment**, choose **Deploy from a branch**.
